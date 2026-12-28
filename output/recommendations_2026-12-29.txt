@@ -1,0 +1,34 @@
+🔋 FINLAND ENERGY ADVISOR
+📅 Tomorrow: Tuesday 29 December 2026
+
+💰 PRICE SUMMARY
+Average: 4.7 c/kWh | Range: 1.8–7.2 c/kWh
+Cheapest window: 01:00–07:00 (1.9 c/kWh)
+Priciest window: 16:00–20:00 (7.1 c/kWh)
+
+🌿 CARBON OUTLOOK
+Avg CO₂: 65 gCO₂/kWh
+
+📋 RECOMMENDED SCHEDULE
+🚗 EV Charging: 00:00–08:00 (2.1 c/kWh) — saves ~€3.01
+🛁 Electric Sauna: 03:00–05:00 (1.8 c/kWh) — saves ~€0.57
+🌡️ Floor Heating: 01:00–05:00 (1.9 c/kWh) — saves ~€0.43
+❄️ Air Conditioning: 03:00–05:00 (1.8 c/kWh) — saves ~€0.16
+🚿 Electric Boiler: 03:00–04:00 (1.8 c/kWh) — saves ~€0.11
+🧺 Washing Machine: 07:00–09:00 (3.6 c/kWh) — saves ~€0.11
+♻️ Tumble Dryer: 07:00–08:00 (3.0 c/kWh) — saves ~€0.11
+🍕 Electric Oven: 07:00–08:00 (3.0 c/kWh) — saves ~€0.11
+🍽️ Dishwasher: 07:00–08:00 (3.0 c/kWh) — saves ~€0.10
+👔 Iron: 07:00–08:00 (3.0 c/kWh) — saves ~€0.05
+
+✅ CHEAPEST 6-HOUR WINDOW: 01:00–07:00 (avg 1.9 c/kWh) — ideal for high-consumption tasks
+⛔ AVOID IF POSSIBLE: 16:00–20:00 (avg 7.1 c/kWh, 1.5× daily average)
+🚗 EV OVERNIGHT WINDOW: 00:00–08:00 (avg 2.1 c/kWh) — overnight avg 3.6 c/kWh (+1.8 vs daytime cheapest)
+🛁 SAUNA (cheapest): Start heating at 07:00 (3.6 c/kWh) → ready at 09:00. Heating costs ~€0.38
+🛁 SAUNA (after work): Heat at 19:00 (7.0 c/kWh) → enjoy at 21:00 — typical Finnish weekday sauna time
+
+💡 DAILY COST ESTIMATE (optimised schedule, one run each)
+  Total: €1.89 — saves up to €4.43 vs peak
+  Includes: EV Charging, Electric Sauna, Floor Heating, Washing Machine, Tumble Dryer, Dishwasher, Electric Boiler
+
+🌡️ Weather: 3°C (2–4°C), Light rain, wind 6 m/s
